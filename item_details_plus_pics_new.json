@@ -22814,7 +22814,13 @@
         "attachmentsslots": 1,
         "cargo_capacity": 0,
         "rotation_preset": "0.0 90.0 0.0",
-        "rotation_preset2": "0.0 -90.0 0.0"
+        "rotation_preset2": "0.0 -90.0 0.0",
+        "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/8718fd18b7cb65d8ef01c828b16c453d976ebb18/PlateCarrierHolster_Desert.png",
+        "dimensionsVisual": [
+            0.24039782583713531,
+            0.231751702260226,
+            0.4178815111517906
+        ]
     },
     {
         "itemName": "PlateCarrierHolster_Green",
