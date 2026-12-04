@@ -20847,7 +20847,7 @@
 	"imageUrl": "https://samsobjectfinder.com/images/gear/consumables/mouflonpelt/mouflonpelt.jpg"
 	},
 	{
-	"objectName": "MouflonSteakMeat",
+	"itemName": "MouflonSteakMeat",
 	"sub_category": "food_crafted",
         "slotSize": 2,
         "attachmentsslots": 0,
