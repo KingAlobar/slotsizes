@@ -759,7 +759,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_12gapellets/ammo_12gapellets.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_12gaPellets.png",
     "image": "images/weapons/ammunition/ammo_12gapellets/ammo_12gapellets.jpg",
     "dimensionsVisual": [
       0.08981165662407875,
@@ -775,7 +775,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_12garubberslug/ammo_12garubberslug.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_12gaRubberSlug.png",
     "image": "images/weapons/ammunition/ammo_12garubberslug/ammo_12garubberslug.jpg",
     "dimensionsVisual": [
       0.08607294410467148,
@@ -791,7 +791,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_12gaslug/ammo_12gaslug.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_12gaSlug.png",
     "image": "images/weapons/ammunition/ammo_12gaslug/ammo_12gaslug.jpg",
     "dimensionsVisual": [
       0.08607294410467148,
@@ -807,7 +807,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_22/ammo_22.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_22.png",
     "image": "images/weapons/ammunition/ammo_22/ammo_22.jpg",
     "dimensionsVisual": [
       0.05906626954674721,
@@ -823,7 +823,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_308win/ammo_308win.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_308Win.png",
     "image": "images/weapons/ammunition/ammo_308win/ammo_308win.jpg",
     "dimensionsVisual": [
       0.07123160734772682,
@@ -839,7 +839,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_308wintracer/ammo_308wintracer.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_308WinTracer.png",
     "image": "images/weapons/ammunition/ammo_308wintracer/ammo_308wintracer.jpg",
     "dimensionsVisual": [
       0.07123160734772682,
@@ -855,7 +855,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_357/ammo_357.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_357.png",
     "image": "images/weapons/ammunition/ammo_357/ammo_357.jpg",
     "dimensionsVisual": [
       0.056489188224077225,
@@ -871,7 +871,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_380/ammo_380.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_380.png",
     "image": "images/weapons/ammunition/ammo_380/ammo_380.jpg",
     "dimensionsVisual": [
       0.0455193854868412,
@@ -983,7 +983,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_45acp/ammo_45acp.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_45ACP.png",
     "image": "images/weapons/ammunition/ammo_45acp/ammo_45acp.jpg",
     "dimensionsVisual": [
       0.060145797207951546,
@@ -999,7 +999,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_545x39/ammo_545x39.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_545x39.png",
     "image": "images/weapons/ammunition/ammo_545x39/ammo_545x39.jpg",
     "dimensionsVisual": [
       0.04853178560733795,
@@ -1015,7 +1015,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_545x39tracer/ammo_545x39tracer.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_545x39Tracer.png",
     "image": "images/weapons/ammunition/ammo_545x39tracer/ammo_545x39tracer.jpg",
     "dimensionsVisual": [
       0.04853178560733795,
@@ -1031,7 +1031,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_556x45/ammo_556x45.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_556x45.png",
     "image": "images/weapons/ammunition/ammo_556x45/ammo_556x45.jpg",
     "dimensionsVisual": [
       0.04853178560733795,
@@ -1047,7 +1047,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_556x45tracer/ammo_556x45tracer.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_556x45Tracer.png",
     "image": "images/weapons/ammunition/ammo_556x45tracer/ammo_556x45tracer.jpg",
     "dimensionsVisual": [
       0.06014348566532135,
@@ -1063,7 +1063,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_762x39/ammo_762x39.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_762x39.png",
     "image": "images/weapons/ammunition/ammo_762x39/ammo_762x39.jpg",
     "dimensionsVisual": [
       0.04853178560733795,
@@ -1079,7 +1079,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_762x39tracer/ammo_762x39tracer.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_762x39Tracer.png",
     "image": "images/weapons/ammunition/ammo_762x39tracer/ammo_762x39tracer.jpg",
     "dimensionsVisual": [
       0.0684027373790741,
@@ -1095,7 +1095,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_762x54/ammo_762x54.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_762x54.png",
     "image": "images/weapons/ammunition/ammo_762x54/ammo_762x54.jpg",
     "dimensionsVisual": [
       0.04853178560733795,
@@ -1111,7 +1111,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_762x54tracer/ammo_762x54tracer.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_762x54Tracer.png",
     "image": "images/weapons/ammunition/ammo_762x54tracer/ammo_762x54tracer.jpg",
     "dimensionsVisual": [
       0.06569714099168777,
@@ -1127,7 +1127,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_9x19/ammo_9x19.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_9x19.png",
     "image": "images/weapons/ammunition/ammo_9x19/ammo_9x19.jpg",
     "dimensionsVisual": [
       0.0577712245285511,
@@ -1143,7 +1143,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_9x39/ammo_9x39.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_9x39.png",
     "image": "images/weapons/ammunition/ammo_9x39/ammo_9x39.jpg",
     "dimensionsVisual": [
       0.07582539319992065,
@@ -1159,7 +1159,7 @@
     "cargo_capacity": 0,
     "rotation_preset": "0.0 90.0 0.0",
     "rotation_preset2": "0.0 -90.0 0.0",
-    "imageUrl": "https://samsobjectfinder.com/images/weapons/ammunition/ammo_9x39ap/ammo_9x39ap.jpg",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/Ammo_9x39AP.png",
     "image": "images/weapons/ammunition/ammo_9x39ap/ammo_9x39ap.jpg",
     "dimensionsVisual": [
       0.04853178560733795,
@@ -9178,7 +9178,8 @@
     "attachmentsslots": 0,
     "cargo_capacity": 0,
     "rotation_preset": "0.0 0.0 0.0",
-    "rotation_preset2": "180.0 0.0 0.0"
+    "rotation_preset2": "180.0 0.0 0.0",
+    "imageUrl": "https://raw.githubusercontent.com/KingAlobar/object-images-missing-or-additional/main/ContaminatedArea_Dynamic.png"
   },
   {
     "itemName": "CookingStand",
